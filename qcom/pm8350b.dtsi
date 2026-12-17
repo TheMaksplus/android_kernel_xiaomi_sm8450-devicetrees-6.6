@@ -363,6 +363,7 @@
 	};
 
 	socd {
+		status = "disabled";
 		polling-delay-passive = <100>;
 		polling-delay = <0>;
 		//thermal-sensors = <&bcl_soc>;
